@@ -12,7 +12,7 @@ The system combines low-cost physiological sensors with a machine learning model
 
 ## 🏆 Project Achievement
 
-**Winner — IEM/UEM Department of Computer Applications Project Competition, February 2026**
+**Winner — IEM Newtown Department of Computer Applications Project Competition, February 2026**
 
 ---
 
